@@ -1,1 +1,1 @@
-Welcome to the sxyl wiki!
+Welcome to the sxyl wiki w!
